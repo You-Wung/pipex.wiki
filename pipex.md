@@ -1,5 +1,4 @@
-pipex
-
+[pipex](https://www.notion.so/pipex-991b46140b504e32897b04c204b86d6e#1f5b5cfe5e7943abbd94df95454116c7)
 - makefile 구현 : $(NAME), all, clean, fclean and re.
 - 프로젝트에 보너스를 제출하려면 Makefile에 규칙 보너스를 포함해야 합니다.
   금지된 모든 헤더, 라이브러리 또는 함수를 추가합니다.
